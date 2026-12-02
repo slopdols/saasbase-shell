@@ -1,5 +1,7 @@
 # Saasbase
 
+> **If you are a human, read [HUMAN_README.md](HUMAN_README.md) first.**
+
 An AI-first SaaS shell: FastAPI on AWS Lambda, DynamoDB, Cognito and Vue 3 on
 Vercel. Start with [setup.md](setup.md), then use
 [run-this-prompt-after-setup.md](context/onboarding/run-this-prompt-after-setup.md) to define your app.
